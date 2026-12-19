@@ -1,73 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-    <!-- 1. Dark outer shadow border -->
+    <!-- Main pitch-obsidian body + razor-crisp ice-blue frame -->
     <item>
         <shape android:shape="rectangle">
-            <corners android:radius="18dp" />
-            <solid android:color="#e604101c" />
+            <corners android:radius="10dp" />
+            <solid android:color="#ff060a0e" />
+            <stroke android:width="1.2dp" android:color="#ff6e9bb5" />
         </shape>
     </item>
 
-    <!-- 2. Main vibrant translucent Vista Aero Glass body + bright icy outer rim -->
-    <item android:left="1dp" android:top="1dp" android:right="1dp" android:bottom="1dp">
+    <!-- Thin horizontal divider line separating title/header from body -->
+    <item
+        android:gravity="top"
+        android:height="1dp"
+        android:top="54dp"
+        android:left="1dp"
+        android:right="1dp">
         <shape android:shape="rectangle">
-            <corners android:radius="17dp" />
-            <gradient
-                android:angle="270"
-                android:startColor="#dd2886b8"
-                android:centerColor="#d6125782"
-                android:endColor="#e60a3859"
-                android:type="linear" />
-            <stroke android:width="1.4dp" android:color="#e0d6f4ff" />
-        </shape>
-    </item>
-
-    <!-- 3. Iconic Vista inner glowing hairline frame -->
-    <item android:left="4dp" android:top="4dp" android:right="4dp" android:bottom="4dp">
-        <shape android:shape="rectangle">
-            <corners android:radius="14dp" />
-            <solid android:color="@android:color/transparent" />
-            <stroke android:width="0.9dp" android:color="#66b0e8ff" />
-        </shape>
-    </item>
-
-    <!-- 4. Crisp top glossy specular glass reflection (tight highlight, not muddy wash) -->
-    <item android:left="2dp" android:top="2dp" android:right="2dp" android:bottom="128dp">
-        <shape android:shape="rectangle">
-            <corners
-                android:topLeftRadius="16dp"
-                android:topRightRadius="16dp"
-                android:bottomLeftRadius="28dp"
-                android:bottomRightRadius="28dp" />
-            <gradient
-                android:angle="270"
-                android:startColor="#88e8f9ff"
-                android:centerColor="#38a6e2ff"
-                android:endColor="#00ffffff"
-                android:type="linear" />
-        </shape>
-    </item>
-
-    <!-- 5. Subtle Vista bottom command-bar panel behind CANCEL / INSTALL -->
-    <item android:gravity="bottom" android:height="60dp"
-        android:left="2dp" android:right="2dp" android:bottom="2dp">
-        <shape android:shape="rectangle">
-            <corners
-                android:bottomLeftRadius="16dp"
-                android:bottomRightRadius="16dp" />
-            <gradient
-                android:angle="270"
-                android:startColor="#55062033"
-                android:endColor="#88041524"
-                android:type="linear" />
-        </shape>
-    </item>
-
-    <!-- 6. Crisp icy separator line above the bottom button strip -->
-    <item android:gravity="bottom" android:height="1dp"
-        android:left="5dp" android:right="5dp" android:bottom="62dp">
-        <shape android:shape="rectangle">
-            <solid android:color="#77a8e6ff" />
+            <solid android:color="#556e9bb5" />
         </shape>
     </item>
 </layer-list>
