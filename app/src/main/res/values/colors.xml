@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="vista_title">#ffffffff</color>
+    <color name="vista_body">#e6eef7</color>
+    <color name="vista_accent">#ff7cd4ff</color>
+    <color name="vista_button_text">#ffffffff</color>
+    <color name="vista_dialog_surface">#e0122c46</color>
+</resources>

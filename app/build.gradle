@@ -1,0 +1,32 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.custom.vista.packageinstaller.overlay'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.custom.vista.packageinstaller.overlay"
+        minSdk 29
+        targetSdk 29
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+        debug {
+            minifyEnabled false
+        }
+    }
+
+    androidResources {
+        noCompress 'arsc'
+    }
+}
+
+dependencies {
+}

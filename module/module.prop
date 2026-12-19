@@ -1,0 +1,6 @@
+id=vista_packageinstaller_overlay
+name=Windows Vista Package Installer Overlay
+version=v1.0
+versionCode=1
+author=shubhambhingawade25
+description=Static RRO giving com.google.android.packageinstaller a rounded Windows Vista Aero Glass dialog theme.

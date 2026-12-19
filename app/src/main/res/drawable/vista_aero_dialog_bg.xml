@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Outer dark Aero drop-border -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="18dp" />
+            <solid android:color="#cc07121e" />
+        </shape>
+    </item>
+    <!-- Main translucent Vista Aero Glass body -->
+    <item android:left="1dp" android:top="1dp" android:right="1dp" android:bottom="1dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="17dp" />
+            <gradient
+                android:angle="270"
+                android:startColor="#e81e4a73"
+                android:centerColor="#e0122c46"
+                android:endColor="#ee0a1a2c"
+                android:type="linear" />
+            <stroke android:width="1.2dp" android:color="#a6b6e0ff" />
+        </shape>
+    </item>
+    <!-- Top glossy Aero glass specular highlight sheen -->
+    <item android:left="2dp" android:top="2dp" android:right="2dp" android:bottom="48dp">
+        <shape android:shape="rectangle">
+            <corners
+                android:topLeftRadius="16dp"
+                android:topRightRadius="16dp"
+                android:bottomLeftRadius="36dp"
+                android:bottomRightRadius="36dp" />
+            <gradient
+                android:angle="270"
+                android:startColor="#55ffffff"
+                android:centerColor="#1effffff"
+                android:endColor="#00ffffff"
+                android:type="linear" />
+        </shape>
+    </item>
+</layer-list>
