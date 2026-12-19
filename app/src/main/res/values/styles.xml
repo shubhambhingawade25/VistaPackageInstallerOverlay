@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Overrides the standard AlertDialog background/corners used by PackageInstaller -->
-    <style name="Theme.AlertDialog.Base" parent="@android:style/Theme.DeviceDefault.DayNight.Dialog.Alert">
+    <style name="Theme.AlertDialog.Base" parent="@android:style/Theme.DeviceDefault.Dialog.Alert">
         <item name="android:windowBackground">@drawable/vista_aero_dialog_bg</item>
         <item name="android:colorBackgroundFloating">@color/vista_dialog_surface</item>
         <item name="android:colorAccent">@color/vista_accent</item>
